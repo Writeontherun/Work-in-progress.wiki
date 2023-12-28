@@ -1,5 +1,12 @@
 # Heading 1
 
+| col1 | col2 |
+--- | ---
+| test 1 | test 2 |
+
+##  Be sure that the spaces are correct or it will not work 
+
+
 Here is my text for my WIP
 For a table be sure to use the correct syntax (code). Knowing Html is helpful for some coding.
 
