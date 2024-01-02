@@ -32,9 +32,7 @@ Here comes my text. The next one is a set of steps:
 
 ## Syntax for adding an email.
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
-* 1. 1. 1. 
-1. 
-1. 
+
 
 
 
