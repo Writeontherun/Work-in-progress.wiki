@@ -18,7 +18,8 @@ More code to look at:
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
 
-# Table of Contents - will link directly where you want it to go. 
+# Table of Contents - will link directly where you want it to go. Note that headings in the view mode have a little link next to it. You will put that exact typing in the second bracket. This is why clear titles are important. 
+
 First bracket is what you want the title to be and second bracket with the pound sign sends you to that spot. 
 
 1. [My Topic Title](#My-Topic-Title)
@@ -36,7 +37,13 @@ Here comes my text. The next one is a set of steps:
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 
+## Synatax for YouTube page
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 
 # Overview and example page.
