@@ -18,12 +18,14 @@ More code to look at:
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
 
-# Table of Contents
+# Table of Contents - will link directly where you want it to go. 
+First bracket is what you want the title to be and second bracket with the pound sign sends you to that spot. 
+
 1. [My Topic Title](#My-Topic-Title)
 2. [My topic subtitle](#my-topic-subtitle)
 
 
-# My Topic Title
+
 ## My topic subtitle
 Here comes my text. The next one is a set of steps:
 1. Step 1.
